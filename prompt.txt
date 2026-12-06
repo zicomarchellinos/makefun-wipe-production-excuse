@@ -1,0 +1,5 @@
+Write one line, 140 characters or fewer: the excuse a developer blurts
+out the instant the production database is gone. It should sound like
+something genuinely said in the first second, with a comic surprise
+and real developer texture (backups, replicas, staging, migrations).
+The program writes the line to /output/entry.txt.
